@@ -1,16 +1,23 @@
-## Hi there 👋
+# TxibiaArtStudio
 
-<!--
-**TxibiaArtStudio/txibiaartstudio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+TxibiaArtStudio is an independent digital art brand focused on character design, fantasy illustration, and visual storytelling.
 
-Here are some ideas to get you started:
+## Internal Tools
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+TxibiaArtStudio develops internal tools for:
+
+- Visual trend analysis
+- Creative workflow optimization
+- Content planning and performance insights
+
+These tools are for personal and professional internal use only and are not distributed to third parties.
+
+## Privacy Policy
+
+Privacy Policy available here:
+https://gist.github.com/TxibiaArtStudio/e964fb233c5f4be002bf4a6dab2745d3
+
+## Contact
+
+For inquiries:
+txibiaartstudio@gmail.com
